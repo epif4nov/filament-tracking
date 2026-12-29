@@ -1,0 +1,11 @@
+# CPU, Python 3.12.10 x64
+numpy==2.5.5
+scipy==1.18.1
+tifffile==2026.12.12
+opencv-contrib-python-headless==5.1.0.95
+scikit-image==0.26.0
+scikit-learn==1.10.0
+joblib==1.6.0
+matplotlib==3.11.2
+pandas==3.1.2
+pillow==13.0.0

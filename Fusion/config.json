@@ -1,0 +1,21 @@
+{
+  "detector": "fusion",
+  "variant": "relaxed",
+  "candidate_limit": 0.4,
+  "tracking": {
+    "mode": "learned",
+    "threshold": 0.18,
+    "max_gap": 2,
+    "min_frames": 2
+  },
+  "weights": {
+    "filter": {
+      "file": "weights/filter.joblib",
+      "sha256": "eb03df9c74b999370d7ddddfbce54d6a6dc1ed50273e69425027df751da136fd"
+    },
+    "link": {
+      "file": "weights/link.joblib",
+      "sha256": "35a22b9ca4d62208e3fca975de29c12208cd625b6936429b78c573750f5453fa"
+    }
+  }
+}

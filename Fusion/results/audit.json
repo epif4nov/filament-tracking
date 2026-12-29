@@ -1,0 +1,82 @@
+{
+  "index_rows": 72,
+  "test_source": "index.csv only",
+  "splits": {
+    "test": {
+      "sequences": 18,
+      "per_density_snr_cell": 2,
+      "speed": {
+        "slow": 14,
+        "fast": 4
+      },
+      "camera": {
+        "2020": 6,
+        "2017": 7,
+        "2024": 3,
+        "2021": 1,
+        "2023": 1
+      },
+      "tracks": 1048,
+      "objects_across_frames": 19559
+    },
+    "val": {
+      "sequences": 18,
+      "per_density_snr_cell": 2,
+      "speed": {
+        "slow": 14,
+        "fast": 4
+      },
+      "camera": {
+        "2017": 7,
+        "2021": 2,
+        "2023": 4,
+        "2024": 5
+      },
+      "tracks": 1092,
+      "objects_across_frames": 20443,
+      "frames": 540,
+      "points": 712452,
+      "adjacent_links": 19285,
+      "arcs_vs_keypoints_px": {
+        "mean": 0.004764,
+        "p95": 0.008753,
+        "max": 0.016564
+      }
+    },
+    "train": {
+      "sequences": 36,
+      "per_density_snr_cell": 4,
+      "speed": {
+        "slow": 26,
+        "fast": 10
+      },
+      "camera": {
+        "2017": 16,
+        "2021": 5,
+        "2020": 6,
+        "2023": 6,
+        "2024": 3
+      },
+      "tracks": 2207,
+      "objects_across_frames": 41683,
+      "frames": 1080,
+      "points": 1534630,
+      "adjacent_links": 39334,
+      "arcs_vs_keypoints_px": {
+        "mean": 0.004755,
+        "p95": 0.008747,
+        "max": 0.014763
+      }
+    }
+  },
+  "passed": [
+    "index_unique_ids_and_seeds",
+    "disjoint_balanced_split",
+    "train_val_zip_crc_and_stack_sha256",
+    "train_val_tiff_shapes_and_types",
+    "train_val_finite_values",
+    "train_val_unique_consecutive_point_keys",
+    "train_val_matching_frame_track_keys_and_endpoints"
+  ],
+  "status": "OK"
+}

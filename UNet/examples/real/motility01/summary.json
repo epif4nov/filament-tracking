@@ -1,0 +1,53 @@
+{
+  "input": "motility_assay_sequence_01.tif",
+  "checkpoint": "submission\\Filament_Challenge_submission_template\\weights\\best_v2_256_int8.pt",
+  "checkpoint_epoch": 29,
+  "model_config": {
+    "in_channels": 1,
+    "out_channels": 2,
+    "base_channels": 32,
+    "heads": 4,
+    "memory_slots": 3,
+    "dropout": 0.0,
+    "memory_type": "bigru",
+    "gru_channels": 48,
+    "multiscale_memory": true,
+    "deep_supervision": true,
+    "extra_heads": [
+      "orientation",
+      "dist",
+      "boundary",
+      "crossing"
+    ]
+  },
+  "shape": [
+    512,
+    512
+  ],
+  "n_frames_total": 30,
+  "n_frames_processed": 30,
+  "tile_size": 256,
+  "tile_overlap": 64,
+  "p_low": 1.0,
+  "p_high": 99.0,
+  "mask_threshold": 0.6,
+  "center_threshold": 0.65,
+  "center_low_threshold": 0.4,
+  "center_gate_radius": 2,
+  "elapsed_sec": 7.25,
+  "n_pred_instances": 1655,
+  "n_pred_tracks": 69,
+  "outputs": {
+    "tracks_csv": "submission\\Filament_Challenge_submission_template\\examples\\real\\motility01\\tracks_pred.csv",
+    "overlay_png": "submission\\Filament_Challenge_submission_template\\examples\\real\\motility01\\overlay_frame_0015.png"
+  },
+  "meta": {
+    "shape": [
+      512,
+      512
+    ],
+    "n_frames": 30,
+    "dtype": "uint16",
+    "mode": "I;16"
+  }
+}

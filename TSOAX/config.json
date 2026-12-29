@@ -1,0 +1,35 @@
+{
+  "order": [
+    "Q",
+    "R",
+    "max_distance",
+    "max_missed"
+  ],
+  "trackers": {
+    "C": [
+      2,
+      2,
+      15,
+      3
+    ],
+    "D": [
+      0.25,
+      3,
+      20,
+      5
+    ],
+    "E": [
+      0.25,
+      3,
+      20,
+      3
+    ]
+  },
+  "shape_weight": 0,
+  "velocity_weight": 0,
+  "cascade": "off",
+  "distance": 5,
+  "coverage": 0.7,
+  "primary": "D-B IDF1_proxy",
+  "bootstrap_seed": 2026
+}
